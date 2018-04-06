@@ -1,1 +1,3 @@
-Welcome to the Beethoven wiki!
+Welcome to the Beethoven wiki, a project of composition and more.
+
+[Motivation](https://github.com/GalvanizedSoftware/Beethoven/wiki/Motivation)
