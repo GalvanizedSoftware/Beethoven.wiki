@@ -4,6 +4,8 @@ Welcome to the Beethoven wiki, a project of composition and more.
 
 Usage
 
+Extending
+
 Internal structure
 
 Unexpected results
